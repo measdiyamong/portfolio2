@@ -68,6 +68,8 @@ export const projects = [
     type: 'Self-initiated concept',
     platform: 'Responsive web',
     preview: 'hotel',
+    designUrl: 'https://www.figma.com/design/l3i8qpoSIEaUDlYz91Bek2/Hotel-Booking-%E2%80%93-UI-Design?t=VcauZhGradGvgney-1',
+    designEmbedUrl: 'https://embed.figma.com/design/l3i8qpoSIEaUDlYz91Bek2/Hotel-Booking-%E2%80%93-UI-Design?embed-host=portfolio2&page-selector=1&theme=light',
     tags: ['Search & discovery', 'Booking flow', 'Responsive design'],
     summary: 'A hotel search and booking concept focused on helping travelers compare options and understand their next step.',
     context: 'This design exploration builds on my experience developing a hotel-booking application. The interface shown here is a design concept and should not be mistaken for a tested or shipped product interface.',

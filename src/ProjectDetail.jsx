@@ -80,6 +80,20 @@ export default function ProjectDetail() {
       <h2>One direction, a few key moments</h2>
       <p>The preview above illustrates the visual direction. These are screen areas to explore in a prototype, not evidence of tested or completed product screens.</p>
       <div className="screen-list">{project.screens.map((screen, index) => <div key={screen}><span>0{index + 1}</span><strong>{screen}</strong><ArrowUpRight size={16} /></div>)}</div>
+      {project.designEmbedUrl && <div className="figma-reference">
+        <div className="figma-reference-heading">
+          <div><span className="eyebrow">DESIGN FILE</span><h3>Hotel Booking — UI Design</h3></div>
+          <a href={project.designUrl} target="_blank" rel="noreferrer">OPEN IN FIGMA <ArrowUpRight size={14} /></a>
+        </div>
+        <div className="figma-embed">
+          <iframe
+            src={project.designEmbedUrl}
+            title={`${project.title} UI design in Figma`}
+            loading="lazy"
+            allowFullScreen
+          />
+        </div>
+      </div>}
     </section>
 
     <section className="project-detail-section">

@@ -26,7 +26,7 @@ Use the project directory as the Vercel root, with `npm run build` as the build 
 
 Profile details, project briefs, design hypotheses, skills, experience and education live in `src/data/portfolio.js`. The interface previews are built in `src/ProjectPreview.jsx` and styled in `src/styles.css`.
 
-The projects are labeled as self-initiated concepts. Their user needs are hypotheses, not research findings; no usability results or shipped product outcomes are claimed. Replace the illustrative interfaces and text with your own Figma work, research, and tested findings as those become available.
+The projects are labeled as self-initiated concepts. Their user needs are hypotheses, not research findings; no usability results or shipped product outcomes are claimed. The Hotel Booking Experience case study includes an embedded Figma design reference and a direct link to open it in Figma. Other interface previews are illustrative concepts.
 
 Verify contact details and all project claims before publishing.
 

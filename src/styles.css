@@ -151,6 +151,12 @@
 .screen-list>div{display:grid;grid-template-columns:55px 1fr auto;align-items:center;border-bottom:1px solid var(--line);padding:16px 3px}
 .screen-list>div>strong{font:500 13px 'Manrope',sans-serif}
 .screen-list svg{color:#a45e43}
+.figma-reference{margin-top:42px}
+.figma-reference-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:16px}
+.figma-reference-heading h3{font:600 clamp(20px,3vw,28px) 'Manrope',sans-serif;letter-spacing:-.05em;margin:8px 0 0}
+.figma-reference-heading>a{display:inline-flex;align-items:center;gap:8px;border-bottom:1px solid var(--ink);padding:8px 0;font:10px 'DM Mono',monospace;letter-spacing:.06em;white-space:nowrap}
+.figma-embed{width:100%;aspect-ratio:16/9;min-height:300px;background:#e9e7df;border:1px solid var(--line);overflow:hidden}
+.figma-embed iframe{display:block;width:100%;height:100%;min-height:300px;border:0}
 .case-disclosure{background:#e9e7df;padding:23px 26px;margin-top:48px}
 .case-disclosure p{max-width:800px;font-size:12px;line-height:1.8;color:#55554f;margin:10px 0 0}
 .case-footer{display:flex;justify-content:space-between;align-items:center}
@@ -185,5 +191,7 @@
   .case-preview-section .fashion-phone{width:min(63%,250px)}
   .case-meta-grid{grid-template-columns:1fr 1fr;row-gap:20px}
   .case-flow{grid-template-columns:1fr 1fr}
+  .figma-reference-heading{align-items:flex-start;flex-direction:column;gap:12px}
+  .figma-embed,.figma-embed iframe{min-height:220px}
   .case-disclosure{padding:18px}
 }
