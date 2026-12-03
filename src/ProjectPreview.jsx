@@ -6,21 +6,6 @@ export default function ProjectPreview({ variant, image, label }) {
     </div>
   }
 
-  if (variant === 'fashion') {
-    return <div className="preview-stage preview-fashion" aria-hidden="true">
-      <div className="fashion-phone">
-        <div className="phone-top"><span>9:41</span><span>•••</span></div>
-        <div className="fashion-brand">FORME<span>.</span><small>NEW SEASON / 26</small></div>
-        <div className="fashion-hero"><span>THE<br />EVERYDAY<br /><i>EDIT</i></span><b>SPRING / SUMMER</b></div>
-        <div className="fashion-products">
-          <div className="fashion-product fashion-product-one"><span>01</span></div>
-          <div className="fashion-product fashion-product-two"><span>02</span></div>
-        </div>
-        <div className="fashion-bottom"><span>DISCOVER</span><span>COLLECTION</span><span>BAG · 02</span></div>
-      </div>
-    </div>
-  }
-
   if (variant === 'hotel') {
     return <div className="preview-stage preview-hotel" aria-hidden="true">
       <div className="hotel-window">

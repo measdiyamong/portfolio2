@@ -67,22 +67,6 @@
 .pos-chart>div i{flex:1;background:#aab49e;height:35%}
 .pos-chart>div i:nth-child(2){height:58%}.pos-chart>div i:nth-child(3){height:43%}.pos-chart>div i:nth-child(4){height:72%}.pos-chart>div i:nth-child(5){height:50%}.pos-chart>div i:nth-child(6){height:82%}.pos-chart>div i:nth-child(7){height:66%}
 .pos-chart>span{font:clamp(5px,.52vw,7px) 'DM Mono',monospace;color:#8a8b81}
-.preview-fashion{display:grid;place-items:center;background:#e9e5dd}
-.fashion-phone{height:92%;width:min(60%,245px);background:#f9f8f4;border:5px solid #252522;border-radius:25px;padding:12px 13px 10px;display:flex;flex-direction:column;box-shadow:0 14px 30px #29261e1c;overflow:hidden}
-.phone-top{display:flex;justify-content:space-between;font:600 8px 'DM Sans',sans-serif}
-.fashion-brand{font:700 18px 'Manrope',sans-serif;letter-spacing:-.06em;margin-top:11px}
-.fashion-brand>span{color:#a45e43}
-.fashion-brand small{display:block;font:7px 'DM Mono',monospace;letter-spacing:.08em;color:#89857e;margin-top:3px}
-.fashion-hero{margin-top:11px;min-height:100px;flex:1;background:linear-gradient(140deg,#b6a99b,#887766 55%,#5f554d);position:relative;display:flex;align-items:center;padding:12px;color:#f8f5ef}
-.fashion-hero>span{font:600 19px/.94 'Manrope',sans-serif;letter-spacing:-.07em}
-.fashion-hero i{font:italic 500 1.1em var(--serif)}
-.fashion-hero>b{position:absolute;bottom:8px;right:8px;font:6px 'DM Mono',monospace}
-.fashion-products{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding-top:9px}
-.fashion-product{height:62px;position:relative}
-.fashion-product-one{background:linear-gradient(160deg,#d9d3ca 0 38%,#879080 39% 100%)}
-.fashion-product-two{background:linear-gradient(155deg,#d9d0c3 0 38%,#a88472 39% 100%)}
-.fashion-product span{position:absolute;right:5px;bottom:4px;color:#fff;font:7px 'DM Mono',monospace}
-.fashion-bottom{display:flex;justify-content:space-between;padding-top:9px;font:6px 'DM Mono',monospace;color:#67665e}
 .preview-hotel{padding:5% 4%;background:#e7e5dc}
 .hotel-window{height:100%;background:#faf9f5;box-shadow:0 15px 40px #26271a14;overflow:hidden;color:#383a34;font-family:'DM Sans',sans-serif}
 .window-bar{height:20px;background:#f1f0eb;display:flex;align-items:center;gap:4px;padding:0 9px}
@@ -131,9 +115,6 @@
 .case-study-type{display:inline-block;border:1px solid #d6d5ce;border-radius:30px;padding:8px 12px;color:#65655e;font:9px 'DM Mono',monospace;letter-spacing:.04em}
 .case-preview-section{padding:30px 0 15px}
 .case-preview-section .preview-stage{height:clamp(300px,48vw,560px)}
-.case-preview-section .fashion-phone{width:min(52%,310px)}
-.case-preview-section .fashion-hero>span{font-size:clamp(21px,3vw,34px)}
-.case-preview-section .fashion-product{height:clamp(70px,12vw,120px)}
 .case-preview-caption{margin:13px 0 0;color:#77776f;font:9px 'DM Mono',monospace;letter-spacing:.08em}
 .case-meta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;border-block:1px solid var(--line);padding:20px 0}
 .case-meta-grid>div{display:grid;gap:8px}
@@ -194,7 +175,6 @@
   .work-footnote>a{white-space:nowrap}
   .approach-grid{grid-template-columns:1fr;gap:28px;padding-top:38px}
   .case-preview-section .preview-stage{height:300px}
-  .case-preview-section .fashion-phone{width:min(63%,250px)}
   .case-meta-grid{grid-template-columns:1fr 1fr;row-gap:20px}
   .case-flow{grid-template-columns:1fr 1fr}
   .figma-reference-heading{align-items:flex-start;flex-direction:column;gap:12px}
