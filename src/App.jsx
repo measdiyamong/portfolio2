@@ -25,7 +25,7 @@ function Header() {
 function ProjectCard({ project, index }) {
   return <motion.article className={`ux-project-card ux-project-${project.preview}`} variants={fadeUp}>
     <Link to={`/projects/${project.slug}`} className="ux-preview-link" aria-label={`Explore ${project.title} case study`}>
-      <ProjectPreview variant={project.preview} />
+      <ProjectPreview variant={project.preview} image={project.previewImage} label={`${project.title} Figma design`} />
       <span className="preview-open"><ArrowUpRight size={20} /></span>
     </Link>
     <div className="project-meta"><span>{project.category}</span><span>{project.number} / {String(projects.length).padStart(2, '0')}</span></div>

@@ -1,8 +1,8 @@
-export default function ProjectPreview({ variant }) {
+export default function ProjectPreview({ variant, image, label }) {
   if (variant === 'figma') {
     return <div className="preview-stage preview-figma">
-      <img src="/images/rocki-studio-figma-thumbnail.png" alt="" />
-      <span>ROCKI STUDIO · FIGMA DESIGN</span>
+      <img src={image} alt="" />
+      <span>{label}</span>
     </div>
   }
 
