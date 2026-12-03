@@ -79,6 +79,22 @@ export const projects = [
     tags: ['Frontend UI', 'Figma', 'Web design'],
     summary: 'A frontend UI design for Rocki Studio, shared as an interactive Figma reference.',
   },
+  {
+    number: '04',
+    slug: 'cinema-management-system',
+    title: 'Cinema Management System',
+    category: 'WEB APP · UI DESIGN',
+    year: '2026',
+    type: 'Figma design reference',
+    platform: 'Web interface',
+    preview: 'figma',
+    previewImage: '/images/cinema-management-figma-thumbnail.png',
+    referenceOnly: true,
+    designUrl: 'https://www.figma.com/design/sIbTetv27GAsLlnwx3Qs6j/CInema-Management-System?node-id=0-1&t=D8DqlqtDalFYDtqc-1',
+    designEmbedUrl: 'https://embed.figma.com/design/sIbTetv27GAsLlnwx3Qs6j/CInema-Management-System?node-id=0-1&embed-host=portfolio2&theme=light',
+    tags: ['Cinema management', 'Web interface', 'Figma'],
+    summary: 'A cinema management system UI design, shared as an interactive Figma reference.',
+  },
 ]
 
 export const skills = [

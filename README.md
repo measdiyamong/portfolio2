@@ -26,7 +26,7 @@ Use the project directory as the Vercel root, with `npm run build` as the build 
 
 Profile details, project briefs, design hypotheses, skills, experience and education live in `src/data/portfolio.js`. The interface previews are built in `src/ProjectPreview.jsx` and styled in `src/styles.css`.
 
-The POS Dashboard and Hotel Booking Experience are presented as self-initiated concepts. Their user needs are hypotheses, not research findings; no usability results or shipped product outcomes are claimed. The Hotel Booking Experience and Rocki Studio Frontend case studies include embedded Figma design references and direct links to open them in Figma.
+The POS Dashboard and Hotel Booking Experience are presented as self-initiated concepts. Their user needs are hypotheses, not research findings; no usability results or shipped product outcomes are claimed. The Hotel Booking Experience, Rocki Studio Frontend, and Cinema Management System case studies include embedded Figma design references and direct links to open them in Figma.
 
 Verify contact details and all project claims before publishing.
 
