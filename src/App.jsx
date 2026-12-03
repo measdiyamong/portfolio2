@@ -28,7 +28,7 @@ function ProjectCard({ project, index }) {
       <ProjectPreview variant={project.preview} />
       <span className="preview-open"><ArrowUpRight size={20} /></span>
     </Link>
-    <div className="project-meta"><span>{project.category}</span><span>{project.number} / 03</span></div>
+    <div className="project-meta"><span>{project.category}</span><span>{project.number} / {String(projects.length).padStart(2, '0')}</span></div>
     <div className="ux-project-heading"><h3>{project.title}</h3><span>{project.type}</span></div>
     <p className="project-description">{project.summary}</p>
     <div className="tags">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div>
@@ -70,12 +70,12 @@ function Home() {
       </section>
 
       <section className="work-section wrap ux-work-section" id="work">
-        <div className="section-label"><span>02 / SELECTED WORK</span><span>THREE DESIGN EXPLORATIONS</span></div>
-        <div className="work-heading"><h2>Ideas into<br /><span>experience.</span></h2><p>Self-initiated concepts exploring useful flows, clear interfaces, and the decisions behind them.</p></div>
+        <div className="section-label"><span>02 / SELECTED WORK</span><span>DESIGN CONCEPTS & FIGMA PROJECTS</span></div>
+        <div className="work-heading"><h2>Ideas into<br /><span>experience.</span></h2><p>Self-initiated concepts and Figma projects exploring useful flows and clear interfaces.</p></div>
         <motion.div className="ux-project-grid" initial="hidden" whileInView="visible" viewport={{ once: true, amount: .08 }} variants={{ visible: { transition: { staggerChildren: .12 } } }}>
           {projects.map((project, index) => <ProjectCard key={project.slug} project={project} index={index} />)}
         </motion.div>
-        <div className="work-footnote"><span>CONCEPT WORK · NOT COMMISSIONED OR VALIDATED</span><a href={profile.github} target="_blank" rel="noreferrer">MORE ON GITHUB <ArrowUpRight size={13} /></a></div>
+        <div className="work-footnote"><span>DESIGN EXPLORATIONS · PROJECT DETAILS IN EACH CASE STUDY</span><a href={profile.github} target="_blank" rel="noreferrer">MORE ON GITHUB <ArrowUpRight size={13} /></a></div>
       </section>
 
       <section className="manifesto ux-manifesto">

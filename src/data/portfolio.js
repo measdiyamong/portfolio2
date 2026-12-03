@@ -86,6 +86,20 @@ export const projects = [
     validation: 'The next step would be to test whether people can compare total cost and room conditions, then improve the flow based on observed friction.',
     note: 'Self-initiated interface concept based on a hotel-booking development project. The visual screens are explorations, not validated product outcomes.',
   },
+  {
+    number: '04',
+    slug: 'rocki-studio-frontend',
+    title: 'Rocki Studio Frontend',
+    category: 'WEB · UI DESIGN',
+    year: '2026',
+    type: 'Figma design reference',
+    platform: 'Web frontend',
+    preview: 'figma',
+    designUrl: 'https://www.figma.com/design/5k7e4TRE7tuQwtPBSz29ds/Rocki-Studio-Frontend?node-id=0-1&p=f&t=JNYMkIempf8fUiPs-0',
+    designEmbedUrl: 'https://embed.figma.com/design/5k7e4TRE7tuQwtPBSz29ds/Rocki-Studio-Frontend?node-id=0-1&embed-host=portfolio2&theme=light',
+    tags: ['Frontend UI', 'Figma', 'Web design'],
+    summary: 'A frontend UI design for Rocki Studio, shared as an interactive Figma reference.',
+  },
 ]
 
 export const skills = [

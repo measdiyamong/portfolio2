@@ -14,10 +14,39 @@ export default function ProjectDetail() {
     </main>
   }
 
+  if (project.designEmbedUrl && project.preview === 'figma') {
+    return <main className="project-detail ux-case-study">
+      <div className="project-detail-nav">
+        <Link to="/" className="back-link">← BACK TO SELECTED WORK</Link>
+        <span>{project.number} / {String(projects.length).padStart(2, '0')}</span>
+      </div>
+      <header className="project-detail-header">
+        <p className="eyebrow">{project.category} — {project.year}</p>
+        <h1>{project.title}</h1>
+        <p className="project-summary">{project.summary}</p>
+        <span className="case-study-type">{project.type} · {project.platform}</span>
+      </header>
+      <section className="project-detail-section figma-project">
+        <div className="figma-reference-heading">
+          <div><span className="eyebrow">INTERACTIVE DESIGN FILE</span><h2>Explore the Figma design</h2></div>
+          <a href={project.designUrl} target="_blank" rel="noreferrer">OPEN IN FIGMA <ArrowUpRight size={14} /></a>
+        </div>
+        <div className="figma-embed">
+          <iframe src={project.designEmbedUrl} title={`${project.title} Figma design`} loading="lazy" allowFullScreen />
+        </div>
+        <p className="figma-project-note">This page presents the design file as provided. Add your project role, design process, and any research or testing details when you’re ready.</p>
+      </section>
+      <footer className="project-detail-footer case-footer">
+        <Link to="/">← Back to all projects</Link>
+        <a href={`mailto:${profile.email}`}>LET'S TALK <ArrowUpRight size={14} /></a>
+      </footer>
+    </main>
+  }
+
   return <main className="project-detail ux-case-study">
     <div className="project-detail-nav">
       <Link to="/" className="back-link">← BACK TO SELECTED WORK</Link>
-      <span>{project.number} / 03</span>
+      <span>{project.number} / {String(projects.length).padStart(2, '0')}</span>
     </div>
 
     <header className="project-detail-header">

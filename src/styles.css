@@ -25,9 +25,12 @@
 .ux-work-section{padding-top:15px}
 .ux-project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%;row-gap:70px}
 .ux-project-card{min-width:0}
-.ux-project-card:nth-child(3){grid-column:1/3;width:47.5%;margin-left:26.25%}
+.ux-project-card:last-child:nth-child(3){grid-column:1/3;width:47.5%;margin-left:26.25%}
 .ux-preview-link{display:block;position:relative}
 .preview-stage{height:clamp(300px,32vw,390px);position:relative;overflow:hidden;background:#e8e5dd}
+.preview-figma{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;background:#1b1b1b;padding:24px}
+.preview-figma img{display:block;width:100%;height:auto;max-height:62%;object-fit:contain}
+.preview-figma>span{align-self:flex-start;color:#f5f4f0;font:9px 'DM Mono',monospace;letter-spacing:.1em}
 .preview-open{position:absolute;right:15px;top:15px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--paper);transition:transform .25s}
 .ux-preview-link:hover .preview-open{transform:rotate(45deg)}
 .preview-pos{padding:7% 5%;background:#e8e8e2}
@@ -157,6 +160,9 @@
 .figma-reference-heading>a{display:inline-flex;align-items:center;gap:8px;border-bottom:1px solid var(--ink);padding:8px 0;font:10px 'DM Mono',monospace;letter-spacing:.06em;white-space:nowrap}
 .figma-embed{width:100%;aspect-ratio:16/9;min-height:300px;background:#e9e7df;border:1px solid var(--line);overflow:hidden}
 .figma-embed iframe{display:block;width:100%;height:100%;min-height:300px;border:0}
+.figma-project{padding-top:38px}
+.figma-project .figma-reference-heading h2{margin-bottom:0}
+.figma-project-note{margin-top:16px;color:#77776f;font-size:12px;line-height:1.7}
 .case-disclosure{background:#e9e7df;padding:23px 26px;margin-top:48px}
 .case-disclosure p{max-width:800px;font-size:12px;line-height:1.8;color:#55554f;margin:10px 0 0}
 .case-footer{display:flex;justify-content:space-between;align-items:center}
@@ -164,7 +170,7 @@
 .project-not-found{min-height:70vh}
 @media(max-width:800px){
   .ux-project-grid{column-gap:4%;row-gap:50px}
-  .ux-project-card:nth-child(3){width:48%;margin-left:26%}
+  .ux-project-card:last-child:nth-child(3){width:48%;margin-left:26%}
   .preview-stage{height:clamp(270px,40vw,340px)}
   .pos-main{gap:9px}
   .approach-grid{gap:5%;grid-template-columns:.7fr 1.3fr}
@@ -173,7 +179,7 @@
   .ux-hero-visual{height:300px}
   .ux-hero-caption{left:12px;right:12px;font-size:7px}
   .ux-project-grid{grid-template-columns:1fr;row-gap:42px}
-  .ux-project-card:nth-child(3){grid-column:auto;width:auto;margin-left:0}
+  .ux-project-card:last-child:nth-child(3){grid-column:auto;width:auto;margin-left:0}
   .preview-stage{height:300px}
   .pos-sidebar{width:22%;gap:7px;padding-inline:2%}
   .pos-sidebar>span{padding-inline:2px}
@@ -192,6 +198,7 @@
   .case-meta-grid{grid-template-columns:1fr 1fr;row-gap:20px}
   .case-flow{grid-template-columns:1fr 1fr}
   .figma-reference-heading{align-items:flex-start;flex-direction:column;gap:12px}
+  .figma-project .figma-reference-heading{align-items:flex-start}
   .figma-embed,.figma-embed iframe{min-height:220px}
   .case-disclosure{padding:18px}
 }

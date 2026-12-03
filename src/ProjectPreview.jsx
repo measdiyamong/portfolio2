@@ -1,4 +1,11 @@
 export default function ProjectPreview({ variant }) {
+  if (variant === 'figma') {
+    return <div className="preview-stage preview-figma">
+      <img src="/images/rocki-studio-figma-thumbnail.png" alt="" />
+      <span>ROCKI STUDIO · FIGMA DESIGN</span>
+    </div>
+  }
+
   if (variant === 'fashion') {
     return <div className="preview-stage preview-fashion" aria-hidden="true">
       <div className="fashion-phone">
