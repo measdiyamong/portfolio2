@@ -31,6 +31,80 @@
 .preview-figma{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;background:#1b1b1b;padding:24px}
 .preview-figma img{display:block;width:100%;height:auto;max-height:62%;object-fit:contain}
 .preview-figma>span{align-self:flex-start;color:#f5f4f0;font:9px 'DM Mono',monospace;letter-spacing:.1em}
+.preview-student{display:flex;align-items:center;justify-content:center;gap:18px;background:#ddd8ca;padding:24px 8%;font-family:'DM Sans',sans-serif}
+.preview-api{display:grid;place-items:center;padding:8%;background:#e8e8e2}
+.api-window{width:min(720px,100%);background:#20211f;color:#f5f4f0;padding:24px 28px;box-shadow:0 18px 40px #26271a1c}
+.api-window-bar{display:flex;align-items:center;gap:6px;border-bottom:1px solid #ffffff20;padding-bottom:15px}
+.api-window-bar i{width:7px;height:7px;border-radius:50%;background:#a45e43}
+.api-window-bar i:nth-child(2){background:#c9a76e}.api-window-bar i:nth-child(3){background:#8c9a7b}
+.api-window-bar span{margin-left:auto;color:#aaa9a1;font:8px 'DM Mono',monospace;letter-spacing:.08em}
+.api-heading{display:grid;gap:5px;padding:22px 0 15px}
+.api-heading>span,.api-heading small{font:8px 'DM Mono',monospace;color:#aaa9a1}
+.api-heading strong{font:600 clamp(22px,3vw,34px) 'Manrope',sans-serif}
+.api-route{display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:10px;border-top:1px solid #ffffff20;padding:12px 0;font:10px 'DM Mono',monospace}
+.api-route b{color:#c8a47a}.api-route span{color:#e8e7df}.api-route small{color:#aaa9a1}
+.preview-shop{display:grid;place-items:center;background:#e4e0d8;padding:5%}
+.shop-window{width:100%;height:100%;overflow:hidden;background:#fbfaf7;color:#272722;font-family:'DM Sans',sans-serif}
+.shop-nav{height:16%;display:flex;align-items:center;justify-content:space-between;padding:0 5%;font-size:clamp(7px,.8vw,11px)}
+.shop-nav>b{font:700 clamp(13px,1.8vw,23px) 'Manrope',sans-serif}.shop-nav>b span{color:#a45e43}
+.shop-nav>small{font-size:.7em;color:#686860}
+.shop-nav>span{font-size:.8em}
+.shop-hero{height:55%;padding:5% 7%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;background:linear-gradient(110deg,#c7b5a2,#e3d8c8 58%,#b4a18e)}
+.shop-hero>span,.shop-hero>small,.shop-hero>b{font:7px 'DM Mono',monospace;letter-spacing:.1em}
+.shop-hero>strong{font:600 clamp(24px,4.2vw,52px)/.95 'Manrope',sans-serif;letter-spacing:-.08em;margin:10px 0}
+.shop-hero>strong i{font:italic 500 1em var(--serif);color:#804a37}
+.shop-hero>b{border-bottom:1px solid currentColor;padding-bottom:5px;margin-top:12px}
+.shop-products{padding:3% 5%;display:grid;gap:8px;font:7px 'DM Mono',monospace}
+.shop-products>div{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.shop-products i{height:48px;background:linear-gradient(135deg,#cab7a4,#efe8de);display:block}
+.shop-products i:nth-child(2){background:linear-gradient(135deg,#756b60,#d9c9b8)}
+.shop-products i:nth-child(3){background:linear-gradient(135deg,#c4b8aa,#e8e4de)}
+.preview-recipe{display:grid;place-items:center;background:#e9e3d8;padding:5%}
+.recipe-window{width:100%;height:100%;overflow:hidden;background:#fbfaf6;padding:4% 5%;color:#302f2a;font-family:'DM Sans',sans-serif}
+.recipe-nav{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e4e0d7;padding-bottom:10px}
+.recipe-nav>b{font:700 clamp(13px,1.6vw,19px) 'Manrope',sans-serif}.recipe-nav>b span{color:#a45e43}
+.recipe-nav>small{font:7px 'DM Mono',monospace;color:#77776f}
+.recipe-tools{display:flex;justify-content:space-between;gap:10px;margin:17px 0}
+.recipe-tools>span,.recipe-tools>b{padding:8px 10px;background:#f0eee7;font-size:8px;color:#77776f}
+.recipe-tools>b{background:#a45e43;color:#fff;white-space:nowrap}
+.recipe-title{display:grid;gap:4px}
+.recipe-title>small{font:7px 'DM Mono',monospace;letter-spacing:.08em;color:#a45e43}
+.recipe-title>strong{font:600 clamp(21px,3.5vw,39px)/.95 'Manrope',sans-serif;letter-spacing:-.07em}
+.recipe-title>strong i{font:italic 500 1em var(--serif);color:#a45e43}
+.recipe-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.recipe-cards>div{display:grid;gap:4px}
+.recipe-cards i{height:52px;display:grid;place-items:center;background:#e8e1d5;font-style:normal;font-size:20px}
+.recipe-cards b{font-size:8px}.recipe-cards small{font-size:7px;color:#77776f}
+.preview-creative{display:flex;align-items:center;justify-content:center;gap:8%;background:#c9b8a5;padding:30px}
+.creative-poster{position:relative;width:65%;height:88%;overflow:hidden;background:#ece4d7;padding:7%;display:flex;flex-direction:column;justify-content:space-between;color:#26231f;box-shadow:0 18px 40px #27231e24}
+.creative-poster-kicker,.creative-poster-caption,.creative-side-note{font:8px 'DM Mono',monospace;letter-spacing:.1em}
+.creative-poster strong{position:relative;z-index:1;font:700 clamp(38px,7vw,86px)/.8 'Manrope',sans-serif;letter-spacing:-.09em}
+.creative-poster em{font:italic 500 .9em var(--serif);color:#9e553c}
+.creative-poster-shapes{position:absolute;inset:23% 10% 12% auto;width:40%;display:flex;gap:8px;transform:rotate(10deg)}
+.creative-poster-shapes i{flex:1;background:#a85c40}
+.creative-poster-shapes i:nth-child(2){background:#d0a47d;margin-top:18%}
+.creative-poster-shapes i:nth-child(3){background:#34322d;margin-top:36%}
+.creative-side-note{color:#f5f4f0;line-height:1.9}
+.student-phone{position:relative;width:32%;height:86%;min-width:150px;border:7px solid #252525;border-radius:24px;background:#f8f7f2;padding:13px 11px;box-shadow:0 18px 36px #25251f24;color:#222320}
+.student-phone-right{margin-bottom:-24px}
+.student-status{display:flex;justify-content:space-between;font:7px 'DM Mono',monospace;margin-bottom:28px}
+.student-greeting{display:block;font:7px 'DM Mono',monospace;letter-spacing:.08em;color:#77776f;margin-bottom:5px}
+.student-phone strong{display:block;font:600 clamp(16px,2vw,25px)/1 'Manrope',sans-serif;letter-spacing:-.06em}
+.student-progress{margin:22px 0 14px;padding:10px;background:#e8e5dc;border-radius:10px}
+.student-progress b{display:block;font:700 19px 'Manrope',sans-serif}
+.student-progress span{font-size:7px;color:#77776f}
+.student-task{display:flex;gap:7px;align-items:center;border-top:1px solid #e1dfd6;padding:9px 0}
+.student-task i{width:8px;height:8px;border-radius:50%;border:1px solid #a45e43}
+.student-task span{display:grid;gap:3px;font-size:8px}
+.student-task small{font-size:6px;color:#77776f}
+.student-week{display:flex;justify-content:space-between;margin:20px 0}
+.student-week span{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:7px;border:1px solid #dedcd4}
+.student-week .active{background:#252525;color:#fff;border-color:#252525}
+.student-class{display:grid;gap:7px;background:#252525;color:#fff;border-radius:10px;padding:12px;margin-top:24px}
+.student-class small{font:6px 'DM Mono',monospace;color:#c9c7be}
+.student-class b{font-size:9px}
+.student-class span{font-size:7px;color:#c9c7be}
+.student-preview-label{position:absolute;left:14px;bottom:12px;color:#77776f;font:8px 'DM Mono',monospace;letter-spacing:.08em}
 .preview-open{position:absolute;right:15px;top:15px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--paper);transition:transform .25s}
 .ux-preview-link:hover .preview-open{transform:rotate(45deg)}
 .preview-pos{padding:7% 5%;background:#e8e8e2}
@@ -102,6 +176,23 @@
 .ux-project-card .project-description{max-width:500px}
 .ux-project-card .text-link{margin-top:20px}
 .work-footnote>a{display:flex;align-items:center;gap:7px}
+.other-projects{margin-top:76px}
+.other-projects .section-label{margin-bottom:18px}
+.other-project-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}
+.other-project-item{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding:16px 2px}
+.other-project-item:hover{color:#a45e43}
+.other-project-item>span{display:grid;gap:5px}
+.other-project-list strong{font:500 14px 'Manrope',sans-serif}
+.other-project-list small{font-size:10px;color:#77776f}
+.other-project-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:14px}
+.other-project-links a{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font:9px 'DM Mono',monospace;text-transform:uppercase}
+.project-implementation .case-meta-grid{margin:24px 0}
+.implementation-features{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.implementation-features li{border-top:1px solid var(--line);padding:13px 0;font-size:12px;line-height:1.6}
+.implementation-tech{margin-top:20px}
+.implementation-links{display:flex;flex-wrap:wrap;gap:20px;margin-top:26px}
+.implementation-links a{display:inline-flex;align-items:center;gap:6px;border-bottom:1px solid var(--ink);padding:8px 0;font:9px 'DM Mono',monospace;letter-spacing:.06em}
+.implementation-links a:hover{color:#a45e43}
 .ux-manifesto{background:#e9e7df}
 .ux-journey{padding-top:15px}
 .approach-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;padding-top:55px}
@@ -112,6 +203,16 @@
 .approach-steps h3{font:600 17px 'Manrope',sans-serif;margin:0 0 7px}
 .approach-steps p{max-width:480px;font-size:12px;line-height:1.8;color:#696961;margin:0}
 .ux-experience{padding-top:15px}
+.about-details .text-link{margin-top:0;font-size:8px}
+.ux-experience .timeline-item .text-link{margin-top:16px}
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.video-card{min-width:0}
+.video-frame{width:100%;aspect-ratio:9/16;overflow:hidden;background:#e9e7df}
+.video-frame iframe{display:block;width:100%;height:100%;border:0}
+.video-card-info{display:flex;flex-direction:column;gap:10px;padding-top:13px}
+.video-card-info span{font-size:12px}
+.video-card-info a,.personal-tiktok-link{color:#9b624b;font:9px 'DM Mono',monospace;letter-spacing:.08em}
+.personal-tiktok-link{display:inline-block;margin-top:28px;border-bottom:1px solid currentColor;padding-bottom:6px}
 .case-study-type{display:inline-block;border:1px solid #d6d5ce;border-radius:30px;padding:8px 12px;color:#65655e;font:9px 'DM Mono',monospace;letter-spacing:.04em}
 .case-preview-section{padding:30px 0 15px}
 .case-preview-section .preview-stage{height:clamp(300px,48vw,560px)}
@@ -144,6 +245,18 @@
 .figma-project{padding-top:38px}
 .figma-project .figma-reference-heading h2{margin-bottom:0}
 .figma-project-note{margin-top:16px;color:#77776f;font-size:12px;line-height:1.7}
+.design-file-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.design-file-card{min-width:0;background:#e9e7df}
+.design-file-preview{display:grid;place-items:center;min-height:300px;max-height:520px;overflow:hidden;background:#1b1b1b;padding:12px}
+.design-file-preview img{display:block;width:auto;height:auto;max-width:100%;max-height:490px;object-fit:contain}
+.design-file-caption{display:grid;align-content:start;gap:8px;padding:16px}
+.design-file-caption strong{font:500 14px 'Manrope',sans-serif}
+.design-file-caption span{color:#77776f;font:9px 'DM Mono',monospace;overflow-wrap:anywhere}
+.design-file-caption>p{margin:5px 0;color:#55554f;font-size:12px;line-height:1.75}
+.design-file-details{display:grid;gap:11px;margin:6px 0 0}
+.design-file-details>div{border-top:1px solid #d6d5ce;padding-top:9px}
+.design-file-details dt{margin-bottom:5px;color:#a45e43;font:9px 'DM Mono',monospace;letter-spacing:.07em;text-transform:uppercase}
+.design-file-details dd{margin:0;color:#696961;font-size:11px;line-height:1.7}
 .case-disclosure{background:#e9e7df;padding:23px 26px;margin-top:48px}
 .case-disclosure p{max-width:800px;font-size:12px;line-height:1.8;color:#55554f;margin:10px 0 0}
 .case-footer{display:flex;justify-content:space-between;align-items:center}
@@ -155,6 +268,8 @@
   .preview-stage{height:clamp(270px,40vw,340px)}
   .pos-main{gap:9px}
   .approach-grid{gap:5%;grid-template-columns:.7fr 1.3fr}
+  .video-grid{gap:14px}
+  .api-window{padding:20px}
 }
 @media(max-width:600px){
   .ux-hero-visual{height:300px}
@@ -162,6 +277,20 @@
   .ux-project-grid{grid-template-columns:1fr;row-gap:42px}
   .ux-project-card:last-child:nth-child(3){grid-column:auto;width:auto;margin-left:0}
   .preview-stage{height:300px}
+  .preview-creative{padding:18px}
+  .creative-poster{width:72%}
+  .creative-poster strong{font-size:clamp(34px,12vw,58px)}
+  .creative-poster-kicker,.creative-poster-caption,.creative-side-note{font-size:6px}
+  .video-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .other-projects{margin-top:55px}
+  .other-project-list{grid-template-columns:1fr}
+  .other-project-item{align-items:flex-start;flex-direction:column}
+  .other-project-links{justify-content:flex-start}
+  .implementation-features{grid-template-columns:1fr}
+  .api-window{padding:16px}
+  .api-route{grid-template-columns:40px 1fr;gap:5px;font-size:8px}
+  .api-route small{grid-column:2}
+  .shop-nav>small{display:none}
   .pos-sidebar{width:22%;gap:7px;padding-inline:2%}
   .pos-sidebar>span{padding-inline:2px}
   .pos-main{padding:3%;gap:9px}
@@ -177,6 +306,7 @@
   .case-preview-section .preview-stage{height:300px}
   .case-meta-grid{grid-template-columns:1fr 1fr;row-gap:20px}
   .case-flow{grid-template-columns:1fr 1fr}
+  .design-file-grid{grid-template-columns:1fr}
   .figma-reference-heading{align-items:flex-start;flex-direction:column;gap:12px}
   .figma-project .figma-reference-heading{align-items:flex-start}
   .figma-embed,.figma-embed iframe{min-height:220px}

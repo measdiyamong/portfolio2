@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowDown, ArrowUpRight, Asterisk, Instagram, Github, Menu, X } from 'lucide-react'
 import { Link, Route, Routes } from 'react-router-dom'
-import { education, experience, profile, projects, skills } from './data/portfolio'
+import { education, experience, otherProjects, profile, projects, skills } from './data/portfolio'
 import ProjectDetail from './ProjectDetail'
 import ProjectPreview from './ProjectPreview'
 
@@ -10,7 +10,7 @@ const fadeUp = { hidden: { opacity: 0, y: 22 }, visible: { opacity: 1, y: 0 } }
 
 function Header() {
   const [open, setOpen] = useState(false)
-  const links = [['Work', '#work'], ['About', '#about'], ['Approach', '#approach'], ['Contact', '#contact']]
+  const links = [['Work', '#work'], ['About', '#about'], ['Experience', '#experience'], ['Approach', '#approach'], ['Contact', '#contact']]
 
   return <header className="header wrap">
     <a className="brand" href="#top" aria-label="Meas Diyamong, home">MD<span>.</span></a>
@@ -25,7 +25,7 @@ function Header() {
 function ProjectCard({ project, index }) {
   return <motion.article className={`ux-project-card ux-project-${project.preview}`} variants={fadeUp}>
     <Link to={`/projects/${project.slug}`} className="ux-preview-link" aria-label={`Explore ${project.title} case study`}>
-      <ProjectPreview variant={project.preview} image={project.previewImage} label={`${project.title} Figma design`} />
+      <ProjectPreview variant={project.preview} image={project.previewImage} label={`${project.title} project preview`} />
       <span className="preview-open"><ArrowUpRight size={20} /></span>
     </Link>
     <div className="project-meta"><span>{project.category}</span><span>{project.number} / {String(projects.length).padStart(2, '0')}</span></div>
@@ -63,19 +63,28 @@ function Home() {
           <h2>Thoughtful by nature.<br /><span>Curious by design.</span></h2>
           <div className="intro-copy">
             <p>I'm an Information Technology student at SETEC Institute with a growing focus on UX/UI design and creating meaningful digital experiences.</p>
-            <p>My technical background helps me understand how interfaces work beyond the screen. As a content creator at ZANDO, I also developed an appreciation for visual communication, brand identity, and audience interests.</p>
+            <p>My technical background helps me understand how interfaces work beyond the screen. My experience as a content creator at ZANDO developed my eye for styling, visual storytelling, brand identity, and audience interests.</p>
             <Link className="text-link" to="/about">A LITTLE MORE ABOUT ME <ArrowUpRight size={15} /></Link>
           </div>
         </div>
       </section>
 
       <section className="work-section wrap ux-work-section" id="work">
-        <div className="section-label"><span>02 / SELECTED WORK</span><span>DESIGN CONCEPTS & FIGMA PROJECTS</span></div>
-        <div className="work-heading"><h2>Ideas into<br /><span>experience.</span></h2><p>Self-initiated concepts and Figma projects exploring useful flows and clear interfaces.</p></div>
+        <div className="section-label"><span>02 / SELECTED WORK</span><span>UX/UI DESIGNS · FIGMA & ADOBE XD</span></div>
+        <div className="work-heading"><h2>Ideas into<br /><span>experience.</span></h2><p>A selection of interface design work across mobile apps, web products, and visual storytelling.</p></div>
         <motion.div className="ux-project-grid" initial="hidden" whileInView="visible" viewport={{ once: true, amount: .08 }} variants={{ visible: { transition: { staggerChildren: .12 } } }}>
           {projects.map((project, index) => <ProjectCard key={project.slug} project={project} index={index} />)}
         </motion.div>
-        <div className="work-footnote"><span>DESIGN EXPLORATIONS · PROJECT DETAILS IN EACH CASE STUDY</span><a href={profile.github} target="_blank" rel="noreferrer">MORE ON GITHUB <ArrowUpRight size={13} /></a></div>
+        <section className="other-projects" aria-labelledby="other-projects-title">
+          <div className="section-label"><span id="other-projects-title">ADDITIONAL EXPLORATIONS</span><span>CODING PROJECTS & STUDY WORK</span></div>
+          <div className="other-project-list">
+            {otherProjects.map(project => <div className="other-project-item" key={project.title}>
+              <span><strong>{project.title}</strong><small>{project.detail}</small></span>
+              <div className="other-project-links">{project.links.map(link => <a key={link.url} href={link.url} target="_blank" rel="noreferrer">{link.label} <ArrowUpRight size={13} /></a>)}</div>
+            </div>)}
+          </div>
+        </section>
+        <div className="work-footnote"><span>SELECTED UX/UI WORK · CODING REFERENCES BELOW</span><a href={profile.github} target="_blank" rel="noreferrer">MORE ON GITHUB <ArrowUpRight size={13} /></a></div>
       </section>
 
       <section className="manifesto ux-manifesto">
@@ -108,7 +117,7 @@ function Home() {
             <h3 className="timeline-heading">EXPERIENCE</h3>
             {experience.map(item => <div className="timeline-item" key={item.company}>
               <span className="timeline-date">{item.date}</span>
-              <div><h4>{item.title}</h4><span className="timeline-company">{item.company}</span><p>{item.detail}</p></div>
+              <div><h4>{item.title}</h4><span className="timeline-company">{item.company}</span><p>{item.detail}</p>{item.projectSlug && <Link className="text-link" to={`/projects/${item.projectSlug}`}>VIEW CREATIVE WORK <ArrowUpRight size={14} /></Link>}</div>
             </div>)}
             <h3 className="timeline-heading education-heading">EDUCATION</h3>
             {education.map(item => <div className="timeline-item education-item" key={item.place}>
@@ -133,15 +142,15 @@ function AboutPage() {
         <p className="eyebrow">A LITTLE MORE ABOUT ME</p>
         <h1>Creative by nature.<br /><span>Curious about people.</span></h1>
         <p>I'm Meas Diyamong, an Information Technology student at SETEC Institute with a growing focus on UX/UI design and creating meaningful digital experiences.</p>
-        <p>My background brings together technology and visual storytelling. Studying Management Information Systems has introduced me to programming, databases, and how digital products are built. At ZANDO, I worked on fashion and lifestyle content, learning to think about visual communication, brand identity, and audience interests.</p>
-        <p>I'm now developing my design practice through self-initiated interface concepts. I want to keep learning how thoughtful research, clear flows, and careful visual choices can make products easier to use.</p>
+        <p>My background brings together technology and visual storytelling. Studying Management Information Systems has introduced me to programming, databases, and how digital products are built. At ZANDO, I worked as a Content Creator, developing fashion and lifestyle content through styling, trend research, and brand-focused storytelling.</p>
+        <p>I'm now developing my UX/UI design practice through self-initiated interface concepts. I bring the same creative curiosity to digital products, with a focus on understanding people, making clear flows, and choosing visual details with intention.</p>
         <a className="text-link" href={`mailto:${profile.email}`}>LET'S TALK <ArrowUpRight size={15} /></a>
       </div>
       <figure className="about-portrait"><img src="/images/MeasDiyamong.JPG" alt="Meas Diyamong" /><figcaption><span>FIG. 02</span><span>MEAS DIYAMONG · CAMBODIA</span></figcaption></figure>
     </section>
     <section className="about-details">
       <div><span className="about-detail-label">BASED IN</span><p>Cambodia</p></div>
-      <div><span className="about-detail-label">FOCUS</span><p>UX/UI design · Digital products · Visual storytelling</p></div>
+      <div><span className="about-detail-label">CREATIVE EXPERIENCE</span><p>Content Creator at ZANDO · Fashion, styling, and visual storytelling</p><Link className="text-link" to="/projects/creative-direction">VIEW CREATIVE WORK <ArrowUpRight size={14} /></Link></div>
       <div><span className="about-detail-label">CURRENTLY LEARNING</span><p>Research-led design, interaction patterns, and prototyping.</p></div>
     </section>
     <footer className="about-footer"><span>DESIGNED WITH INTENTION. BUILT WITH CURIOSITY.</span><Link to="/">BACK TO SELECTED WORK ↗</Link></footer>
