@@ -256,7 +256,7 @@ export default function ProjectDetail() {
     <section className="case-preview-section" aria-label={`${project.title} interface concept`}>
       {project.designEmbedUrl ? <div className="figma-reference case-preview-figma">
         <div className="figma-reference-heading">
-          <div><span className="eyebrow">INTERACTIVE DESIGN FILE</span><h3>Hotel Booking — UI Design</h3></div>
+          <div><span className="eyebrow">INTERACTIVE DESIGN FILE</span><h3>{project.designTitle}</h3></div>
           <a href={project.designUrl} target="_blank" rel="noreferrer">OPEN IN FIGMA <ArrowUpRight size={14} /></a>
         </div>
         <div className="figma-embed">
