@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowDown, ArrowUpRight, Asterisk, Instagram, Github, Menu, X } from 'lucide-react'
 import { Link, Route, Routes } from 'react-router-dom'
-import { education, experience, otherProjects, profile, projects, skills } from './data/portfolio'
+import { education, experience, graphicDesignWorks, otherProjects, profile, projects, skills } from './data/portfolio'
 import ProjectDetail from './ProjectDetail'
 import ProjectPreview from './ProjectPreview'
 
@@ -52,8 +52,7 @@ function Home() {
           <div className="hero-side-note">CURIOSITY<br />MEETS CLARITY <Asterisk size={17} /></div>
         </div>
         <div className="hero-visual ux-hero-visual">
-          <div className="hero-visual-image"><img src="/images/MeasDiyamong.JPG" alt="Portrait of Meas Diyamong" /></div>
-          <div className="ux-hero-caption"><span>MEAS DIYAMONG</span><span>JUNIOR UX/UI DESIGNER · CAMBODIA</span></div>
+          <div className="hero-visual-image"><img src="/images/portfolio-banner.jpg" alt="Meas Diyamong UX/UI designer banner with the tagline designing with purpose" width="1719" height="768" /></div>
         </div>
       </section>
 
@@ -75,6 +74,21 @@ function Home() {
         <motion.div className="ux-project-grid" initial="hidden" whileInView="visible" viewport={{ once: true, amount: .08 }} variants={{ visible: { transition: { staggerChildren: .12 } } }}>
           {projects.map((project, index) => <ProjectCard key={project.slug} project={project} index={index} />)}
         </motion.div>
+        <section className="graphic-design-section" aria-labelledby="graphic-design-title">
+          <div className="section-label"><span id="graphic-design-title">GRAPHIC DESIGN REFERENCES</span><span>COURSEWORK & VISUAL EXPLORATIONS</span></div>
+          <p className="graphic-design-intro">A selection of finished graphic design work from my coursework, spanning print layout, product advertising, and promotional artwork. The menu design retains its Group SV11 attribution.</p>
+          <div className="graphic-design-grid">
+            {graphicDesignWorks.map(work => <article className="graphic-design-card" key={work.title}>
+              <div className="graphic-artwork"><img src={work.image} alt={work.alt} loading="lazy" /></div>
+              <div className="graphic-work-meta">
+                <span>{work.category}</span>
+                <h3>{work.title}</h3>
+                <p>{work.description}</p>
+                {work.credit && <small>{work.credit}</small>}
+              </div>
+            </article>)}
+          </div>
+        </section>
         <section className="other-projects" aria-labelledby="other-projects-title">
           <div className="section-label"><span id="other-projects-title">ADDITIONAL EXPLORATIONS</span><span>CODING PROJECTS & STUDY WORK</span></div>
           <div className="other-project-list">

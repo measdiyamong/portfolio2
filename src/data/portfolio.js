@@ -17,9 +17,10 @@ export const projects = [
     year: '2026',
     type: 'Self-initiated concept',
     platform: 'Desktop web',
-    preview: 'pos',
+    preview: 'figma',
+    previewImage: '/images/pos-system-figma-thumbnail.webp',
     designTitle: 'POS System UI — Teal',
-    designUrl: 'https://www.figma.com/design/BCIsc80QckmbLW2taXLOq5/POS-System-UI--Teal-?node-id=0-1&t=cAQVqVcFPJetkZOX-1',
+    designUrl: 'https://www.figma.com/design/BCIsc80QckmbLW2taXLOq5/POS-System-UI--Teal-?node-id=0-1&t=fRsRH7Kn4Pc9plxO-1',
     designEmbedUrl: 'https://embed.figma.com/design/BCIsc80QckmbLW2taXLOq5/POS-System-UI--Teal-?node-id=0-1&embed-host=portfolio2&theme=light',
     tags: ['Information hierarchy', 'Dashboard', 'Responsive UI'],
     summary: 'A point-of-sale dashboard concept for making everyday store tasks easier to scan and act on.',
@@ -197,9 +198,8 @@ export const projects = [
     position: 'UX/UI Designer',
     platform: 'Mobile app',
     preview: 'student',
-    previewImage: '/images/student-productivity-figma-thumbnail.png',
     referenceOnly: true,
-    designUrl: 'https://www.figma.com/design/XF4DqkFcbQ4of6lMXMW8Dd/Student-Productivity-App?node-id=0-1&t=8vCeOVDU1yTsZ3J8-11',
+    designUrl: 'https://www.figma.com/design/XF4DqkFcbQ4of6lMXMW8Dd/Student-Productivity-App?t=p24JBsvXBKd7Dla8-1',
     designEmbedUrl: 'https://embed.figma.com/design/XF4DqkFcbQ4of6lMXMW8Dd/Student-Productivity-App?node-id=0-1&embed-host=portfolio2&theme=light',
     tags: ['Student productivity', 'Mobile UX', 'Figma'],
     summary: 'A student productivity app design for organizing tasks, study planning, and daily academic priorities.',
@@ -228,6 +228,7 @@ export const projects = [
     position: 'Content Creator · ZANDO',
     platform: 'Social media',
     preview: 'creative',
+    previewImage: '/images/zando-content-creator-cover.jpg',
     tags: ['Creative direction', 'Fashion styling', 'Video editing'],
     summary: 'Fashion and lifestyle content shaped by styling, trend research, and brand-focused visual storytelling.',
     context: 'At ZANDO Cambodia, I created fashion and lifestyle content for social media. The work brought together styling, trend research, visual presentation, and an understanding of the brand and its audience.',
@@ -347,6 +348,52 @@ export const projects = [
   },
 ]
 
+export const graphicDesignWorks = [
+  {
+    title: 'Trifold Food Menu',
+    category: 'PRINT DESIGN · MENU',
+    image: '/images/graphic-trifold-menu.jpg',
+    alt: 'Three-panel food menu with product photography and pricing',
+    description: 'A three-panel menu layout balancing food photography, item names, and prices.',
+    credit: 'Team assignment · Group SV11',
+  },
+  {
+    title: 'Burger Promotion',
+    category: 'FOOD · ADVERTISING',
+    image: '/images/graphic-burger-promo.jpg',
+    alt: 'Burger promotion artwork',
+    description: 'A bold food promotion centered on burger imagery and offer-led messaging.',
+  },
+  {
+    title: 'Vivo Smartphone Advertisement',
+    category: 'PRODUCT · TECHNOLOGY',
+    image: '/images/graphic-vivo-ad.jpg',
+    alt: 'Vivo smartphone advertisement',
+    description: 'A phone advertisement built around product photography and campaign messaging.',
+  },
+  {
+    title: 'Automotive Campaign',
+    category: 'PRODUCT · AUTOMOTIVE',
+    image: '/images/graphic-car-ad.jpg',
+    alt: 'Automotive campaign artwork featuring a pickup truck',
+    description: 'An automotive campaign composition focused on the vehicle and its branding.',
+  },
+  {
+    title: 'OMO Product Advertisement',
+    category: 'PRODUCT · CONSUMER GOODS',
+    image: '/images/graphic-omo-ad.jpg',
+    alt: 'OMO laundry product advertisement',
+    description: 'A detergent product visual combining package imagery, color, and promotional copy.',
+  },
+  {
+    title: 'Discount Promotion Poster',
+    category: 'CAMPAIGN · PROMOTION',
+    image: '/images/graphic-sale-poster.jpg',
+    alt: 'Circular discount promotion poster',
+    description: 'A promotional poster using a circular layout and discount-focused messaging.',
+  },
+]
+
 export const otherProjects = [
   { title: 'ClothingStore API', detail: 'Backend development · ASP.NET Core, PostgreSQL, JWT', links: [{ label: 'GitHub', url: 'https://github.com/measdiyamong/ClothingStoreAPI' }] },
   { title: 'ClotheShop', detail: 'Angular storefront · product browsing and shopping cart', links: [{ label: 'Live site', url: 'https://clothes-sand.vercel.app/' }, { label: 'GitHub', url: 'https://github.com/measdiyamong/Ng_final_y2s2' }] },
@@ -360,7 +407,7 @@ export const otherProjects = [
 export const skills = [
   { title: 'UX design', items: ['User flows', 'Information architecture', 'Wireframing', 'Interaction design'] },
   { title: 'UI design', items: ['Visual hierarchy', 'Typography & layout', 'Color & composition', 'Responsive interfaces'] },
-  { title: 'Tools & technology', items: ['Figma', 'Adobe XD', 'HTML / CSS / JavaScript', 'React & Angular', 'C# / ASP.NET Core'] },
+  { title: 'Tools & technology', items: ['Figma', 'Adobe XD', 'Adobe Photoshop', 'Adobe Premiere Pro', 'HTML / CSS / JavaScript', 'React & Angular', 'C# / ASP.NET Core'] },
 ]
 
 export const experience = [

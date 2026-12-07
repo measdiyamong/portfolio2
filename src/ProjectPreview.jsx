@@ -34,6 +34,13 @@ export default function ProjectPreview({ variant, image, label }) {
   }
 
   if (variant === 'creative') {
+    if (image) {
+      return <div className="preview-stage preview-creative-image" aria-label={label}>
+        <img src={image} alt={label} />
+        <span>ZANDO CAMBODIA · PUBLISHED VIDEO</span>
+      </div>
+    }
+
     return <div className="preview-stage preview-creative" aria-label={label}>
       <div className="creative-poster">
         <span className="creative-poster-kicker">ZANDO CAMBODIA · SOCIAL CONTENT</span>
